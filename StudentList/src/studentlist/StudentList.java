@@ -11,7 +11,7 @@ import java.util.Scanner;
 /**
  *
  * @author Megha Patel
- * @modifiedby Swati Patel
+ * @modifiedby SwatiPatel
  */
 public class StudentList {
 
